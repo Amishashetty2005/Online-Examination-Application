@@ -1,0 +1,617 @@
+/* =========================
+   GLOBAL
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f4f7fb;
+  color: #1e293b;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* =========================
+   UNIVERSITY HEADER
+========================= */
+
+.topbar {
+  width: 100%;
+  background: linear-gradient(90deg, #0f172a, #1e3a8a);
+  padding: 14px 40px;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.topbar img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  background: white;
+  border-radius: 50%;
+  padding: 6px;
+}
+
+.topbar-content h1 {
+  color: white;
+  font-size: 34px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.topbar-content p {
+  color: #cbd5e1;
+  margin-top: 6px;
+  font-size: 16px;
+}
+
+/* =========================
+   COMMON PAGE
+========================= */
+
+.page-container,
+.dashboard-container,
+.home-container,
+.login-container {
+  min-height: 100vh;
+  padding: 40px;
+}
+
+/* =========================
+   HOME PAGE
+========================= */
+
+.home-container {
+  background: linear-gradient(135deg, #dbeafe, #f8fbff);
+}
+
+.home-title {
+  text-align: center;
+  font-size: 46px;
+  color: #1e3a8a;
+  margin-top: 40px;
+  margin-bottom: 50px;
+  font-weight: bold;
+}
+
+.card-wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.portal-card {
+  background: white;
+  border-radius: 24px;
+  padding: 35px;
+  min-height: 220px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  border: 1px solid #dbeafe;
+  transition: 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.portal-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 30px rgba(0,0,0,0.12);
+}
+
+.portal-card h2 {
+  color: #2563eb;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.portal-card p {
+  color: #64748b;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+/* =========================
+   LOGIN PAGE
+========================= */
+
+.login-container {
+  background: linear-gradient(135deg, #dbeafe, #eff6ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card,
+.login-box {
+  width: 430px;
+  background: white;
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+}
+
+.card h2,
+.login-box h2 {
+  text-align: center;
+  color: #1d4ed8;
+  margin-bottom: 30px;
+  font-size: 32px;
+}
+
+.card input,
+.login-box input,
+.form-input,
+.admin-card input,
+.admin-card select {
+  width: 100%;
+  padding: 15px;
+  margin-top: 14px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  outline: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.card input:focus,
+.login-box input:focus,
+.form-input:focus,
+.admin-card input:focus,
+.admin-card select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 8px rgba(37,99,235,0.25);
+}
+
+.card button,
+.login-box button,
+.form-btn {
+  width: 100%;
+  margin-top: 22px;
+  padding: 15px;
+  border-radius: 12px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.card button:hover,
+.login-box button:hover,
+.form-btn:hover {
+  background: #1d4ed8;
+  transform: scale(1.02);
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+
+.dashboard-container {
+  background: #f8fafc;
+}
+
+.dashboard-title {
+  text-align: center;
+  font-size: 42px;
+  color: #1e3a8a;
+  margin-top: 30px;
+  margin-bottom: 45px;
+  font-weight: bold;
+}
+
+/* =========================
+   GRID
+========================= */
+
+.admin-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.admin-card {
+  background: white;
+  padding: 35px;
+  border-radius: 24px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+  border: 1px solid #dbeafe;
+}
+
+.admin-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 30px rgba(0,0,0,0.12);
+}
+
+.admin-card h2 {
+  color: #2563eb;
+  margin-bottom: 15px;
+  font-size: 28px;
+}
+
+.admin-card p {
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* =========================
+   FORM CARD
+========================= */
+
+.form-card {
+  width: 500px;
+  background: white;
+  padding: 35px;
+  margin: auto;
+  border-radius: 24px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.form-card h2 {
+  text-align: center;
+  color: #1d4ed8;
+  margin-bottom: 25px;
+  font-size: 30px;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+.table-container {
+  width: 95%;
+  margin: 45px auto;
+  overflow-x: auto;
+}
+
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.results-table thead {
+  background: #2563eb;
+  color: white;
+}
+
+.results-table th {
+  padding: 20px;
+  font-size: 17px;
+  text-align: center;
+}
+
+.results-table td {
+  padding: 18px;
+  text-align: center;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 15px;
+}
+
+.results-table tbody tr:hover {
+  background: #eff6ff;
+}
+
+.results-table td:nth-child(4) {
+  color: #16a34a;
+  font-weight: bold;
+  font-size: 17px;
+}
+
+/* =========================
+   EXAM QUESTION CARD
+========================= */
+
+.question-card {
+  background: white;
+  padding: 35px;
+  border-radius: 24px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.07);
+}
+
+.question-card h3 {
+  color: #1e293b;
+  margin-bottom: 25px;
+  font-size: 22px;
+}
+
+.question-card label {
+  display: block;
+  padding: 14px;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  background: #f8fafc;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.question-card label:hover {
+  background: #dbeafe;
+}
+
+.question-card input {
+  margin-right: 12px;
+}
+
+/* =========================
+   STATUS TEXT
+========================= */
+
+.success-text {
+  color: #16a34a;
+  margin-top: 12px;
+  text-align: center;
+}
+
+.error-text {
+  color: #dc2626;
+  margin-top: 12px;
+  text-align: center;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media screen and (max-width: 768px) {
+
+  .topbar {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .topbar img {
+    width: 75px;
+    height: 75px;
+  }
+
+  .topbar-content h1 {
+    font-size: 24px;
+  }
+
+  .home-title,
+  .dashboard-title {
+    font-size: 32px;
+  }
+
+  .card-wrapper,
+  .admin-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card,
+  .login-box,
+  .form-card {
+    width: 100%;
+  }
+
+  .results-table th,
+  .results-table td {
+    padding: 12px;
+    font-size: 13px;
+  }
+}
+/* =========================
+   GLOBAL HEADER
+========================= */
+
+.top-header {
+  width: 100%;
+  background: linear-gradient(90deg, #0f172a, #1e3a8a);
+  padding: 14px 40px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.college-logo {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+  background: white;
+  border-radius: 50%;
+  padding: 5px;
+}
+
+.college-details h1 {
+  color: white;
+  font-size: 28px;
+  margin: 0;
+  font-weight: 700;
+}
+
+.college-details p {
+  color: #cbd5e1;
+  margin-top: 4px;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+/* =========================
+   PAGE BACKGROUND
+========================= */
+
+body {
+  background: #f1f5f9;
+}
+
+/* =========================
+   MAIN DASHBOARD
+========================= */
+
+.dashboard-container {
+  min-height: 100vh;
+  padding: 40px;
+}
+
+.dashboard-title {
+  text-align: center;
+  font-size: 38px;
+  color: #1e3a8a;
+  margin-bottom: 35px;
+  font-weight: 700;
+}
+
+/* =========================
+   CARD DESIGN
+========================= */
+
+.admin-card,
+.portal-card,
+.form-card,
+.login-box {
+  background: rgba(255,255,255,0.95);
+  border-radius: 20px;
+  border: 1px solid #dbeafe;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.admin-card:hover,
+.portal-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(37,99,235,0.18);
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+button,
+.form-btn {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 14px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+button:hover,
+.form-btn:hover {
+  transform: scale(1.03);
+  background: linear-gradient(135deg, #1d4ed8, #1e40af);
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+input,
+select {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  margin-top: 10px;
+  font-size: 15px;
+  transition: 0.3s;
+  background: white;
+}
+
+input:focus,
+select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 8px rgba(37,99,235,0.25);
+  outline: none;
+}
+
+/* =========================
+   TABLE
+========================= */
+
+.table-container {
+  margin-top: 40px;
+  overflow-x: auto;
+}
+
+.results-table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.results-table thead {
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  color: white;
+}
+
+.results-table th,
+.results-table td {
+  padding: 18px;
+  text-align: center;
+}
+
+.results-table tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.results-table tbody tr:hover {
+  background: #dbeafe;
+  transition: 0.2s;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media screen and (max-width: 768px) {
+
+  .top-header {
+    flex-direction: column;
+    text-align: center;
+    padding: 18px;
+  }
+
+  .college-logo {
+    width: 65px;
+    height: 65px;
+  }
+
+  .college-details h1 {
+    font-size: 22px;
+  }
+
+  .dashboard-title {
+    font-size: 28px;
+  }
+
+  .admin-grid,
+  .card-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
